@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoulLight — 7-Day Rajyoga & Visual Murli</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              200: '#fde68a',
+              300: '#f3d58d',
+              400: '#e5b94c',
+              500: '#d4a017'
+            }
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      transition: background 0.35s ease, color 0.35s ease;
+      overflow-x: hidden;
+    }
+
+    /* LIGHT THEME — High-Contrast Pure Lotus */
+    body.light-mode {
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 55%, #f8fafc 100%);
+      color: #0f172a;
+    }
+    body.light-mode .glass {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid #cbd5e1;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    }
+    body.light-mode .glass-light {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #0f172a;
+    }
+    body.light-mode .text-white { color: #0f172a !important; }
+    body.light-mode .text-slate-200,
+    body.light-mode .text-slate-300,
+    body.light-mode .text-slate-400 { color: #334155 !important; }
+    body.light-mode .text-gold-300,
+    body.light-mode .text-gold-200 { color: #b45309 !important; }
+    body.light-mode .text-emerald-300 { color: #047857 !important; }
+    body.light-mode .text-amber-300 { color: #b45309 !important; }
+    body.light-mode input,
+    body.light-mode textarea,
+    body.light-mode select {
+      background: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #94a3b8 !important;
+    }
+    body.light-mode input::placeholder,
+    body.light-mode textarea::placeholder {
+      color: #64748b !important;
+    }
+    body.light-mode aside,
+    body.light-mode header {
+      background: rgba(255, 255, 255, 0.97);
+      border-color: #e2e8f0;
+    }
+    body.light-mode nav.fixed {
+      background: rgba(255, 255, 255, 0.98);
+      border-color: #e2e8f0;
+    }
+    body.light-mode #battery-ring + g,
+    body.light-mode svg circle[stroke="rgba(255,255,255,0.12)"] {
+      stroke: #e2e8f0 !important;
+    }
+    body.light-mode #battery-ring,
+    body.light-mode #med-timer-ring {
+      stroke: #d97706 !important;
+    }
+    body.light-mode #game-overlay {
+      background: rgba(255, 255, 255, 0.88) !important;
+    }
+    body.light-mode .border-white\/10,
+    body.light-mode .border-white\/15 {
+      border-color: #e2e8f0 !important;
+    }
+
+    /* WARM THEME — Soft Sunrise Peach & Cream */
+    body.warm-mode {
+      background: linear-gradient(140deg, #fff7ed 0%, #ffedd5 45%, #fef3c7 100%);
+      color: #431407;
+    }
+    body.warm-mode .glass {
+      background: rgba(255, 251, 235, 0.82);
+      border: 1px solid rgba(217, 119, 6, 0.24);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 12px 30px rgba(154, 52, 18, 0.08);
+    }
+    body.warm-mode .glass-light {
+      background: rgba(254, 243, 199, 0.72);
+      border: 1px solid rgba(217, 119, 6, 0.18);
+    }
+    body.warm-mode .text-white { color: #431407 !important; }
+    body.warm-mode .text-slate-200,
+    body.warm-mode .text-slate-300,
+    body.warm-mode .text-slate-400 { color: #7c2d12 !important; }
+    body.warm-mode .text-gold-300,
+    body.warm-mode .text-gold-200 { color: #b45309 !important; }
+    body.warm-mode aside,
+    body.warm-mode header {
+      background: rgba(255, 247, 237, 0.88);
+      border-color: rgba(217, 119, 6, 0.22);
+    }
+
+    /* DARK THEME — Serene Obsidian Charcoal & Warm Gold (No Blue) */
+    body.dark-mode {
+      background: radial-gradient(circle at top right, #262018 0%, #141210 55%, #0c0a09 100%);
+      color: #f5f5f4;
+    }
+    body.dark-mode .glass {
+      background: rgba(28, 25, 23, 0.78);
+      border: 1px solid rgba(243, 213, 141, 0.22);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+    body.dark-mode .glass-light {
+      background: rgba(41, 37, 36, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    body.dark-mode aside,
+    body.dark-mode header {
+      background: rgba(20, 18, 16, 0.88);
+      border-color: rgba(243, 213, 141, 0.16);
+    }
+
+    #soul-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .qa-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, opacity 0.35s ease;
+      opacity: 0;
+    }
+    .qa-content.open {
+      max-height: 240px;
+      opacity: 1;
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 30px rgba(243, 213, 141, 0.45); }
+      50% { transform: scale(1.22); box-shadow: 0 0 65px rgba(251, 191, 36, 0.85); }
+    }
+    .orb-breathing { animation: breathe 8s ease-in-out infinite; }
+
+    @keyframes sparklePop {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) scale(0); opacity: 0; }
+    }
+    .sparkle-particle {
+      position: fixed;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #fde68a;
+      pointer-events: none;
+      z-index: 9999;
+      animation: sparklePop 0.75s ease-out forwards;
+    }
+
+    @keyframes dissolveFade {
+      0% { opacity: 1; transform: scale(1); filter: blur(0px); }
+      100% { opacity: 0; transform: scale(1.08) translateY(-18px); filter: blur(8px); }
+    }
+    .dissolve-anim { animation: dissolveFade 1.4s ease-out forwards; }
+  </style>
+</head>
+<body class="warm-mode">
+  <!-- Background Floating Jyoti Bindu Particles -->
+  <canvas id="soul-canvas"></canvas>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-5 right-5 z-50 opacity-0 -translate-y-4 transition-all duration-300 pointer-events-none"></div>
+
+  <!-- App Shell -->
+  <div class="relative z-10 flex min-h-screen">
+    <!-- Left Sidebar (Desktop/Tablet) -->
+    <aside class="hidden md:flex flex-col w-64 shrink-0 sticky top-0 h-screen border-r border-white/10 p-5 gap-6 backdrop-blur-xl">
+      <!-- Brand + Brahma Kumaris Jyoti Bindu SVG Logo -->
+      <div class="flex items-center gap-3">
+        <svg viewBox="0 0 64 64" class="w-10 h-10 shrink-0" aria-label="Brahma Kumaris Jyoti Bindu Emblem">
+          <defs>
+            <radialGradient id="bkGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="35%" stop-color="#fde68a" />
+              <stop offset="70%" stop-color="#f59e0b" stop-opacity="0.7" />
+              <stop offset="100%" stop-color="#dc2626" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#bkGlow)" />
+          <g stroke="#fbbf24" stroke-width="2" stroke-linecap="round" opacity="0.85">
+            <line x1="32" y1="4" x2="32" y2="12" />
+            <line x1="32" y1="52" x2="32" y2="60" />
+            <line x1="4" y1="32" x2="12" y2="32" />
+            <line x1="52" y1="32" x2="60" y2="32" />
+            <line x1="12" y1="12" x2="18" y2="18" />
+            <line x1="46" y1="46" x2="52" y2="52" />
+            <line x1="52" y1="12" x2="46" y2="18" />
+            <line x1="18" y1="46" x2="12" y2="52" />
+          </g>
+          <circle cx="32" cy="32" r="7" fill="#ffffff" />
+        </svg>
+        <div>
+          <h1 class="font-serif text-xl font-bold text-white leading-tight">SoulLight</h1>
+          <p class="text-[11px] text-gold-300 font-medium">Om Shanti • Rajyoga</p>
+        </div>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="flex-1 flex flex-col gap-1.5 overflow-y-auto pr-1">
+        <button data-tab="home" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-3 text-left">🏠 Home</button>
+        <button data-tab="murli" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">📜 Aaj Ki Murli</button>
+        <button data-tab="meditate" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">🧘 Meditation</button>
+        <button data-tab="course" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">✨ 7-Day Course</button>
+        <button data-tab="tasks" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">✅ Daily Tasks</button>
+        <button data-tab="videos" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">💛 Baba's Message</button>
+        <button data-tab="classes" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">🎓 Didi & Bhai Classes</button>
+        <button data-tab="centres" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">📍 Nearby Centres</button>
+        <button data-tab="game" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">🎮 Virtue Game</button>
+        <button data-tab="worry" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">🕊️ Worry Bin</button>
+        <button data-tab="about" class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left">🪷 About BK</button>
+      </nav>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="sticky top-0 z-30 border-b border-white/10 px-4 sm:px-6 py-3 flex items-center justify-between gap-3 backdrop-blur-xl">
+        <div class="flex items-center gap-2 md:hidden">
+          <span class="text-xl">✨</span>
+          <span class="font-serif text-lg font-bold text-white">SoulLight</span>
+        </div>
+        <div class="hidden md:block text-xs text-slate-300 font-medium">
+          Om Shanti • Peace, Purity & Positive Vibrations
+        </div>
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Theme Selector -->
+          <div class="flex items-center gap-1 p-1 rounded-full glass-light">
+            <button data-theme-btn="light" onclick="setTheme('light')" class="theme-opt-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition flex items-center gap-1 text-slate-300">☀️ <span class="hidden sm:inline">Light</span></button>
+            <button data-theme-btn="warm" onclick="setTheme('warm')" class="theme-opt-btn px-2.5 py-1 rounded-full text-[11px] font-bold transition flex items-center gap-1 bg-gold-400/25 text-gold-300 border border-gold-400/40">🌅 <span class="hidden sm:inline">Warm</span></button>
+            <button data-theme-btn="dark" onclick="setTheme('dark')" class="theme-opt-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition flex items-center gap-1 text-slate-300">🌙 <span class="hidden sm:inline">Dark</span></button>
+          </div>
+          <!-- Streak & Battery Pills -->
+          <div class="px-2.5 py-1 rounded-full glass-light text-[11px] font-bold text-gold-300">🔥 <span id="header-streak">1</span>d</div>
+          <div class="px-2.5 py-1 rounded-full glass-light text-[11px] font-bold text-emerald-300">🔋 <span id="header-battery">20%</span></div>
+        </div>
+      </header>
+
+      <!-- Content Container -->
+      <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 pb-24 md:pb-10 space-y-6">
+        <!-- HOME TAB -->
+        <section id="tab-home" class="tab-panel space-y-6">
+          <!-- Hero + Soul Battery Ring -->
+          <div class="glass rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="space-y-3 text-center sm:text-left">
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-gold-400/15 text-gold-300">Om Shanti • Welcome Back</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">Charge Your Soul With Peace & Light</h2>
+              <p class="text-sm text-slate-300 max-w-lg">Read Aaj Ki Murli, practice calm Rajyoga meditation, and stay centered all day.</p>
+              <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
+                <button onclick="switchTab('murli')" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">Read Aaj Ki Murli</button>
+                <button onclick="switchTab('meditate')" class="px-5 py-2.5 rounded-xl glass-light text-gold-300 font-semibold text-sm">Start Meditation</button>
+              </div>
+            </div>
+            <div class="relative w-32 h-32 shrink-0 flex items-center justify-center">
+              <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="8" />
+                <circle id="battery-ring" cx="60" cy="60" r="52" fill="none" stroke="#f3d58d" stroke-width="8" stroke-linecap="round" stroke-dasharray="326.72" stroke-dashoffset="261.38" />
+              </svg>
+              <div class="absolute text-center">
+                <div id="battery-percent" class="text-2xl font-bold text-white">20%</div>
+                <div id="battery-status" class="text-[10px] text-gold-300 font-medium">Ready to Charge</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Daily Positive Thoughts Section -->
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-white">Daily Positive Thoughts</h3>
+                <p class="text-xs text-slate-300">Har din ek shant aur shaktishali vichaar se apna mann charge karein</p>
+              </div>
+              <button onclick="nextHomeThought()" class="px-4 py-2 rounded-full glass-light text-xs font-bold text-gold-300 hover:border-gold-400/50 transition">
+                Next Thought ↻
+              </button>
+            </div>
+
+            <!-- Featured Thought of the Moment -->
+            <div class="glass rounded-3xl p-6 sm:p-7 space-y-3 border border-gold-400/30">
+              <div class="flex items-center justify-between">
+                <span id="home-thought-tag" class="px-3 py-1 rounded-full text-[11px] font-bold bg-gold-400/15 text-gold-300">Inner Peace</span>
+                <button onclick="copyHomeThought()" class="text-xs font-semibold text-gold-300 hover:underline">Copy 💛</button>
+              </div>
+              <p id="home-thought-text" class="font-serif text-xl sm:text-2xl italic text-white leading-relaxed">
+                "Shanti koi bahar dhoondhne ki cheez nahi hai — yeh mera apna swabhav aur meri asli shakti hai."
+              </p>
+              <p id="home-thought-sub" class="text-xs text-slate-300">Om Shanti • Take 10 seconds to feel this thought deeply.</p>
+            </div>
+
+            <!-- 3 Mini Positive Thought Cards -->
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div class="glass rounded-2xl p-4 space-y-1.5">
+                <div class="text-xs font-bold text-gold-300">🌅 Morning Affirmation</div>
+                <p class="text-sm text-slate-200 leading-relaxed">"Aaj mera din shant, khushiyon bhara aur mere kalyan ke liye hai."</p>
+              </div>
+              <div class="glass rounded-2xl p-4 space-y-1.5">
+                <div class="text-xs font-bold text-gold-300">🕊️ Inner Peace</div>
+                <p class="text-sm text-slate-200 leading-relaxed">"Main situation se alag, ek shant aur chamakti hui aatma hoon."</p>
+              </div>
+              <div class="glass rounded-2xl p-4 space-y-1.5">
+                <div class="text-xs font-bold text-gold-300">💛 Karma & Happiness</div>
+                <p class="text-sm text-slate-200 leading-relaxed">"Jise main duayein deta hoon, wahi khushi lautkar mere paas aati hai."</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- AAJ KI MURLI TAB -->
+        <section id="tab-murli" class="tab-panel hidden space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 class="font-serif text-3xl font-bold text-white">Aaj Ki Murli</h2>
+              <p id="murli-date-subtitle" class="text-xs sm:text-sm text-slate-300 mt-1">26 December 2026 • Effortless visual reading & calm narration</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button data-day="today" onclick="selectMurliDay('today')" class="murli-day-pill px-4 py-2 rounded-full text-xs font-bold transition bg-gold-400/20 border border-gold-400/50 text-gold-300">Today</button>
+              <button data-day="yesterday" onclick="selectMurliDay('yesterday')" class="murli-day-pill px-4 py-2 rounded-full text-xs font-semibold transition glass-light text-slate-300 hover:border-gold-400/40">Yesterday</button>
+              <button data-day="daybefore" onclick="selectMurliDay('daybefore')" class="murli-day-pill px-4 py-2 rounded-full text-xs font-semibold transition glass-light text-slate-300 hover:border-gold-400/40">24 Dec</button>
+            </div>
+          </div>
+
+          <div class="glass rounded-3xl p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-400/15 text-gold-300">Essence (Saar)</span>
+              <div class="flex gap-2">
+                <button onclick="toggleMurliNarration()" class="px-3.5 py-1.5 rounded-full glass-light text-xs font-semibold text-gold-300 flex items-center gap-1.5">
+                  <span id="narrate-icon">🔊</span><span id="narrate-label">Listen Murli</span>
+                </button>
+                <button onclick="toggleFullMurli()" class="px-3.5 py-1.5 rounded-full bg-gold-400/20 border border-gold-400/40 text-xs font-bold text-gold-300">
+                  <span id="full-murli-toggle-badge">Read Full Murli ↓</span>
+                </button>
+              </div>
+            </div>
+            <p id="murli-saar" class="font-serif text-lg sm:text-xl italic text-white leading-relaxed"></p>
+
+            <!-- Full Murli Box -->
+            <div id="full-murli-box" class="hidden pt-4 border-t border-white/10 space-y-3 text-sm text-slate-200 leading-relaxed">
+              <h4 class="font-serif text-lg font-bold text-gold-300">Full Murli (Puri Murli)</h4>
+              <div id="murli-full-text" class="space-y-3"></div>
+            </div>
+          </div>
+
+          <!-- Interactive Q&A -->
+          <div class="glass rounded-2xl p-5 cursor-pointer" onclick="toggleQA()">
+            <div class="flex items-center justify-between gap-3">
+              <h3 id="murli-question" class="font-semibold text-sm sm:text-base text-white"></h3>
+              <span id="qa-toggle-badge" class="text-xs font-bold text-gold-300 shrink-0">Reveal Answer ↓</span>
+            </div>
+            <div id="qa-answer-box" class="qa-content">
+              <p id="murli-answer" class="text-sm text-slate-300 pt-3 mt-3 border-t border-white/10 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- Visual Story Deck -->
+          <div class="glass rounded-3xl p-6 space-y-4">
+            <div id="story-progress-bars" class="flex gap-1.5"></div>
+            <div class="flex items-center justify-between text-xs text-slate-300">
+              <span id="murli-theme" class="font-bold text-gold-300 uppercase tracking-wider"></span>
+              <span>Card <span id="murli-index-text">1</span> / <span id="murli-total-text">5</span></span>
+            </div>
+            <div class="text-center py-4 space-y-3">
+              <div id="murli-visual" class="text-5xl"></div>
+              <h3 id="murli-point" class="font-serif text-xl sm:text-2xl font-bold text-white"></h3>
+              <p id="murli-example" class="text-sm text-slate-300 max-w-xl mx-auto leading-relaxed"></p>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+              <div class="flex gap-2">
+                <button onclick="prevMurliCard()" class="px-4 py-2 rounded-xl glass-light text-sm font-semibold text-slate-300">← Prev</button>
+                <button onclick="nextMurliCard()" class="px-4 py-2 rounded-xl glass-light text-sm font-semibold text-slate-300">Next →</button>
+                <button onclick="toggleMurliAutoplay()" class="px-3.5 py-2 rounded-xl glass-light text-xs font-semibold text-gold-300 flex items-center gap-1.5">
+                  <span id="autoplay-icon">▶</span><span id="autoplay-label">60s Story Mode</span>
+                </button>
+              </div>
+              <button id="murli-got-it-btn" onclick="markMurliGotIt()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">Got It ✨ (+10%)</button>
+            </div>
+          </div>
+
+          <!-- Dharna, Vardan & Slogan -->
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="glass rounded-2xl p-5 space-y-3">
+              <h3 class="font-serif text-lg font-bold text-gold-300">Dharna Ke Mukhya Saar</h3>
+              <ul id="murli-dharna-list" class="space-y-2 text-sm text-slate-300"></ul>
+            </div>
+            <div class="space-y-4">
+              <div class="glass rounded-2xl p-5 space-y-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-serif text-lg font-bold text-gold-300">Vardan</h3>
+                  <button onclick="copyKeepsake('vardan')" class="text-xs font-semibold text-gold-300 hover:underline">Copy 💛</button>
+                </div>
+                <p id="murli-vardan" class="text-sm text-slate-200 italic"></p>
+              </div>
+              <div class="glass rounded-2xl p-5 space-y-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-serif text-lg font-bold text-gold-300">Slogan</h3>
+                  <button onclick="copyKeepsake('slogan')" class="text-xs font-semibold text-gold-300 hover:underline">Copy 💛</button>
+                </div>
+                <p id="murli-slogan" class="text-sm text-slate-200 font-medium"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MEDITATION TAB -->
+        <section id="tab-meditate" class="tab-panel hidden space-y-6">
+          <div class="glass rounded-3xl p-6 sm:p-8 text-center space-y-6">
+            <div>
+              <h2 class="font-serif text-3xl font-bold text-white">Meditation Room</h2>
+              <p id="breath-prompt" class="text-sm text-gold-300 mt-1">Press Play to Begin Your Quiet Pause</p>
+            </div>
+
+            <div class="relative w-40 h-40 mx-auto flex items-center justify-center">
+              <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="6" />
+                <circle id="med-timer-ring" cx="60" cy="60" r="54" fill="none" stroke="#f3d58d" stroke-width="6" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="0" />
+              </svg>
+              <div id="jyoti-orb" class="absolute w-20 h-20 rounded-full bg-gradient-to-br from-white via-gold-200 to-amber-500 shadow-[0_0_35px_rgba(243,213,141,0.55)] flex items-center justify-center">
+                <span id="med-time-display" class="text-slate-950 font-bold text-sm">05:00</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2">
+              <button data-sec="180" onclick="setMedTimer(180)" class="med-preset-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-light">3 Min</button>
+              <button data-sec="300" onclick="setMedTimer(300)" class="med-preset-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-gold-400/20 border border-gold-400/50 text-gold-300">5 Min</button>
+              <button data-sec="600" onclick="setMedTimer(600)" class="med-preset-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-light">10 Min</button>
+            </div>
+
+            <div class="max-w-md mx-auto grid sm:grid-cols-2 gap-3 text-left">
+              <label class="text-xs text-slate-300 space-y-1 block">
+                <span>Peaceful Soundscape</span>
+                <select id="soundscape-select" onchange="updateSoundscape()" class="w-full rounded-xl px-3 py-2 bg-slate-900/60 border border-white/15 text-white text-xs">
+                  <option value="drone">Golden Dawn Drone</option>
+                  <option value="chimes">Peaceful Temple Chimes</option>
+                  <option value="om">Om Deep Vibration</option>
+                  <option value="flute">Soft Flute Breeze</option>
+                  <option value="rain">Calm Rain & Peace</option>
+                  <option value="silence">Pure Silence</option>
+                </select>
+              </label>
+              <label class="text-xs text-slate-300 space-y-1 block">
+                <span>Volume</span>
+                <input id="med-volume" type="range" min="0" max="1" step="0.05" value="0.5" oninput="updateVolume(this.value)" class="w-full accent-amber-400 mt-2" />
+              </label>
+            </div>
+
+            <div class="flex justify-center gap-3">
+              <button id="med-play-btn" onclick="toggleMeditation()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">▶ Start Meditation</button>
+              <button onclick="resetMeditation()" class="px-5 py-3 rounded-xl glass-light text-slate-300 font-semibold text-sm">↺ Reset</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7-DAY COURSE TAB -->
+        <section id="tab-course" class="tab-panel hidden space-y-5">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-serif text-3xl font-bold text-white">7-Day Rajyoga Course</h2>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1">Simple visual lessons to understand Soul, Supreme Soul, Karma & Peace</p>
+            </div>
+            <span id="course-progress-text" class="px-3.5 py-1.5 rounded-full glass-light text-xs font-bold text-gold-300">0 / 7 Days</span>
+          </div>
+          <div id="course-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- DAILY TASKS TAB -->
+        <section id="tab-tasks" class="tab-panel hidden space-y-5">
+          <div>
+            <h2 class="font-serif text-3xl font-bold text-white">Daily Micro-Tasks</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Small mindful habits to keep your soul battery glowing all day</p>
+          </div>
+          <div id="tasks-list" class="space-y-3"></div>
+        </section>
+
+        <!-- BABA'S MESSAGE VIDEOS TAB -->
+        <section id="tab-videos" class="tab-panel hidden space-y-6">
+          <div>
+            <h2 class="font-serif text-3xl font-bold text-white">Baba's Positive Messages</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Daily Avyakt Sandesh & uplifting reminders from Brahma Kumaris</p>
+          </div>
+          <div class="glass rounded-3xl p-6 sm:p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span id="active-video-tag" class="px-3 py-1 rounded-full text-xs font-bold bg-gold-400/15 text-gold-300">Inner Peace</span>
+              <span id="active-video-emoji" class="text-3xl">🕊️</span>
+            </div>
+            <h3 id="active-video-overlay-title" class="font-serif text-2xl font-bold text-white">Baba's Message: Shanti Aur Khushi Ki Chabi</h3>
+            <p id="active-video-overlay-quote" class="italic text-gold-300 text-base">"Meethe bachche — apni shanti ko kisi external situation ka mohtaj mat banao."</p>
+            <p id="active-video-title" class="hidden"></p>
+            <p id="active-video-desc" class="text-sm text-slate-300">Apni shanti ko kisi situation ke hawale mat karo — khud ko soul samajhkar halka raho.</p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a id="active-video-link" href="https://www.youtube.com/results?search_query=brahma+kumaris+aaj+ka+sandesh+baba+positive+message" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">▶ Watch on YouTube</a>
+              <button onclick="markVideoWatched()" class="px-5 py-2.5 rounded-xl glass-light text-gold-300 font-semibold text-sm">Felt Peaceful ✨ (+5%)</button>
+            </div>
+          </div>
+          <div id="baba-video-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- DIDI & BHAI CLASSES TAB -->
+        <section id="tab-classes" class="tab-panel hidden space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 class="font-serif text-3xl font-bold text-white">Didi & Bhai Classes</h2>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1">18 inspiring YouTube classes by BK Shivani Didi & BK Suraj Bhai</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button data-speaker="all" onclick="filterClasses('all')" class="class-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-gold-400/20 border border-gold-400/50 text-gold-300">All Classes</button>
+              <button data-speaker="shivani" onclick="filterClasses('shivani')" class="class-filter-btn px-4 py-2 rounded-full text-xs font-semibold transition glass-light text-slate-300">BK Shivani Didi</button>
+              <button data-speaker="suraj" onclick="filterClasses('suraj')" class="class-filter-btn px-4 py-2 rounded-full text-xs font-semibold transition glass-light text-slate-300">BK Suraj Bhai</button>
+            </div>
+          </div>
+          <div id="classes-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- NEARBY CENTRES TAB -->
+        <section id="tab-centres" class="tab-panel hidden space-y-5">
+          <div>
+            <h2 class="font-serif text-3xl font-bold text-white">Nearby BK Centres</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Apni city enter karke nearest Brahma Kumaris Rajyoga centre ka address paayein</p>
+          </div>
+          <div class="glass rounded-2xl p-4 flex flex-col sm:flex-row gap-3">
+            <input id="centre-city-input" type="text" placeholder="Enter city (e.g., Gurugram, Delhi, Mumbai, Jaipur...)" class="flex-1 rounded-xl px-4 py-2.5 bg-slate-900/50 border border-white/15 text-white text-sm focus:outline-none focus:border-gold-400" />
+            <button onclick="searchCentres()" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">Find Centres</button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="quickSearchCity('Gurugram')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Gurugram</button>
+            <button onclick="quickSearchCity('Delhi')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Delhi</button>
+            <button onclick="quickSearchCity('Noida')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Noida</button>
+            <button onclick="quickSearchCity('Faridabad')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Faridabad</button>
+            <button onclick="quickSearchCity('Mumbai')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Mumbai</button>
+            <button onclick="quickSearchCity('Jaipur')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Jaipur</button>
+            <button onclick="quickSearchCity('Pune')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Pune</button>
+            <button onclick="quickSearchCity('Bengaluru')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Bengaluru</button>
+            <button onclick="quickSearchCity('Chandigarh')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Chandigarh</button>
+            <button onclick="quickSearchCity('Ahmedabad')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Ahmedabad</button>
+            <button onclick="quickSearchCity('Hyderabad')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Hyderabad</button>
+            <button onclick="quickSearchCity('Lucknow')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Lucknow</button>
+            <button onclick="quickSearchCity('Indore')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Indore</button>
+            <button onclick="quickSearchCity('Kolkata')" class="px-3 py-1 rounded-full glass-light text-xs font-semibold text-gold-300">Kolkata</button>
+          </div>
+          <div id="centres-results" class="space-y-3"></div>
+        </section>
+
+        <!-- ABOUT BRAHMA KUMARIS TAB -->
+        <section id="tab-about" class="tab-panel hidden space-y-6">
+          <div class="glass rounded-3xl p-6 sm:p-8 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-gold-400/15 text-gold-300">🪷 About Brahma Kumaris</span>
+            <h2 class="font-serif text-3xl font-bold text-white">Prajapita Brahma Kumaris Ishwariya Vishwa Vidyalaya</h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Founded in 1936–1937 by <strong>Prajapita Brahma (Dada Lekhraj)</strong>, Brahma Kumaris is a worldwide spiritual movement dedicated to personal transformation and world renewal through <strong>Rajyoga Meditation</strong>. It is the largest spiritual organization in the world led by women.
+            </p>
+            <div class="grid sm:grid-cols-3 gap-4 pt-2">
+              <div class="glass-light rounded-2xl p-4 text-center">
+                <div class="text-2xl font-bold text-gold-300">110+</div>
+                <div class="text-xs text-slate-300 mt-1">Countries Worldwide</div>
+              </div>
+              <div class="glass-light rounded-2xl p-4 text-center">
+                <div class="text-2xl font-bold text-gold-300">Mount Abu</div>
+                <div class="text-xs text-slate-300 mt-1">HQ: Madhuban / Shantivan</div>
+              </div>
+              <div class="glass-light rounded-2xl p-4 text-center">
+                <div class="text-2xl font-bold text-gold-300">1937</div>
+                <div class="text-xs text-slate-300 mt-1">Established Year</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="glass rounded-2xl p-5 space-y-2">
+              <h3 class="font-serif text-lg font-bold text-gold-300">4 Pillars of Lifestyle</h3>
+              <ul class="text-sm text-slate-300 space-y-1.5">
+                <li><strong>Gyan (Knowledge):</strong> Understanding Soul, Supreme Soul & Karma.</li>
+                <li><strong>Yog (Meditation):</strong> Connecting the mind lovingly with the Divine Source.</li>
+                <li><strong>Dharna (Virtues):</strong> Practicing peace, purity, love & tolerance daily.</li>
+                <li><strong>Seva (Service):</strong> Sharing positive vibrations with the world.</li>
+              </ul>
+            </div>
+            <div class="glass rounded-2xl p-5 space-y-3 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-lg font-bold text-gold-300">Begin Your Journey</h3>
+                <p class="text-sm text-slate-300 mt-1">All courses and meditation sessions at Brahma Kumaris centres are offered free of cost as a service to humanity.</p>
+              </div>
+              <div class="flex gap-2">
+                <button onclick="switchTab('course')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 text-xs font-bold">Start 7-Day Course</button>
+                <button onclick="switchTab('centres')" class="px-4 py-2 rounded-xl glass-light text-gold-300 text-xs font-semibold">Find Centre</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIRTUE CATCH GAME TAB -->
+        <section id="tab-game" class="tab-panel hidden space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="font-serif text-3xl font-bold text-white">Soul Virtue Catch</h2>
+              <p class="text-xs sm:text-sm text-slate-300">Catch golden virtues (Peace, Love, Joy) & dodge Anger, Ego, Stress!</p>
+            </div>
+            <div class="flex gap-2 text-xs font-bold">
+              <span class="px-3 py-1.5 rounded-full glass-light text-gold-300">Score: <span id="game-score">0</span></span>
+              <span class="px-3 py-1.5 rounded-full glass-light text-emerald-300">Best: <span id="game-best">0</span></span>
+              <span class="px-3 py-1.5 rounded-full glass-light">Lives: <span id="game-lives">❤️❤️❤️</span></span>
+            </div>
+          </div>
+          <div class="relative glass rounded-3xl overflow-hidden h-[380px]">
+            <canvas id="virtue-game-canvas" class="w-full h-full block"></canvas>
+            <div id="game-overlay" class="absolute inset-0 bg-slate-950/65 backdrop-blur-sm flex flex-col items-center justify-center text-center p-6 gap-4">
+              <h3 id="game-overlay-title" class="font-serif text-2xl font-bold text-white">Ready to Catch Positivity?</h3>
+              <p id="game-overlay-desc" class="text-sm text-slate-300 max-w-sm">Move your glowing Jyoti Bindu left & right using mouse, touch, or arrow keys.</p>
+              <button onclick="startVirtueGame()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">▶ Start Game</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- WORRY BIN TAB -->
+        <section id="tab-worry" class="tab-panel hidden space-y-5">
+          <div>
+            <h2 class="font-serif text-3xl font-bold text-white">Overthinking Trash Bin</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Apni tension ya worry likho aur use light me dissolve kar do</p>
+          </div>
+          <div class="relative glass rounded-3xl p-6 space-y-4">
+            <textarea id="worry-input" rows="4" placeholder="Jo baat dimag ko pareshan kar rahi hai, yahan likhkar let go kar do..." class="w-full rounded-2xl p-4 bg-slate-900/50 border border-white/15 text-white text-sm focus:outline-none focus:border-gold-400"></textarea>
+            <button onclick="letGoWorry()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm">🕊️ Dissolve & Let Go</button>
+            <div id="worry-dissolve-overlay" class="hidden absolute inset-0 rounded-3xl bg-slate-950/80 flex items-center justify-center p-6 text-center">
+              <p id="worry-dissolve-text" class="text-white"></p>
+            </div>
+          </div>
+          <div id="affirmation-box" class="hidden glass rounded-2xl p-5 border border-gold-400/40 text-center space-y-1">
+            <div class="text-xs font-bold text-gold-300 uppercase tracking-wider">Positive Affirmation</div>
+            <p id="affirmation-text" class="font-serif text-lg italic text-white"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 glass border-t border-white/10 px-2 py-1.5 flex justify-around items-center">
+    <button data-tab="home" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px]"><span>🏠</span><span>Home</span></button>
+    <button data-tab="murli" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px]"><span>📜</span><span>Murli</span></button>
+    <button data-tab="meditate" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px]"><span>🧘</span><span>Meditate</span></button>
+    <button data-tab="videos" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px]"><span>💛</span><span>Baba</span></button>
+    <button data-tab="classes" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px]"><span>🎓</span><span>Classes</span></button>
+    <button data-tab="centres" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px]"><span>📍</span><span>Centres</span></button>
+  </nav>
+
+  <!-- 7-Day Lesson Modal -->
+  <div id="lesson-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass rounded-3xl max-w-lg w-full max-h-[88vh] overflow-y-auto p-6 space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span id="modal-day-badge" class="text-[11px] font-bold uppercase tracking-wider text-gold-300"></span>
+          <h3 id="modal-title" class="font-serif text-2xl font-bold text-white mt-0.5"></h3>
+        </div>
+        <button onclick="closeLessonModal()" class="w-8 h-8 rounded-full glass-light text-slate-300 font-bold">✕</button>
+      </div>
+      <div id="modal-visual" class="glass-light rounded-2xl p-4 flex items-center justify-center"></div>
+      <p id="modal-desc" class="text-sm text-slate-200 leading-relaxed"></p>
+      <div class="glass-light rounded-2xl p-3.5 text-xs text-slate-300 italic"><strong class="text-gold-300 not-italic">Example: </strong><span id="modal-example"></span></div>
+      <ul id="modal-points" class="space-y-2 text-xs text-slate-300"></ul>
+      <div class="glass-light rounded-2xl p-3.5 text-xs text-slate-300"><strong class="text-emerald-300">Today's Practice: </strong><span id="modal-practice"></span></div>
+      <div class="text-center font-serif italic text-gold-300 text-sm" id="modal-takeaway"></div>
+      <button id="modal-complete-btn" onclick="toggleCompleteCurrentDay()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-amber-400 text-slate-950 font-bold text-sm">Complete Day & Earn Golden Badge ✨</button>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // STATE & LOCAL STORAGE
+    // ==========================================
+    const STORAGE_KEY = 'soullight_state_v1';
+    const defaultState = {
+      battery: 20,
+      streak: 1,
+      theme: 'warm',
+      completedDays: [],
+      completedTasks: [],
+      completedMurliCards: [],
+      meditationDoneToday: false
+    };
+    let state = { ...defaultState };
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+      if (saved && typeof saved === 'object') {
+        state = { ...defaultState, ...saved };
+      }
+    } catch (e) {}
+
+    // ==========================================
+    // THEME SELECTOR (LIGHT / WARM / DARK)
+    // ==========================================
+    function applyTheme(theme) {
+      const valid = ['light', 'warm', 'dark'];
+      const chosen = valid.includes(theme) ? theme : 'warm';
+      document.body.classList.remove('light-mode', 'warm-mode', 'dark-mode', 'dawn-mode', 'evening-mode');
+      document.body.classList.add(`${chosen}-mode`);
+
+      document.querySelectorAll('.theme-opt-btn').forEach(btn => {
+        if (btn.dataset.themeBtn === chosen) {
+          btn.className = 'theme-opt-btn px-2.5 py-1 rounded-full text-[11px] font-bold transition flex items-center gap-1 bg-gold-400/25 text-gold-300 border border-gold-400/40';
+        } else {
+          btn.className = 'theme-opt-btn px-2.5 py-1 rounded-full text-[11px] font-semibold transition flex items-center gap-1 text-slate-300 hover:text-white';
+        }
+      });
+    }
+
+    function setTheme(theme) {
+      state.theme = theme;
+      applyTheme(theme);
+      saveState();
+      const names = { light: 'Light Mode ☀️', warm: 'Warm Saffron Mode 🌅', dark: 'Dark Mode 🌙' };
+      showToast(`Switched to ${names[theme] || theme}`, '✨');
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function updateBatteryUI() {
+      const pct = Math.min(100, Math.max(0, state.battery || 0));
+      const headerBattery = document.getElementById('header-battery');
+      const headerStreak = document.getElementById('header-streak');
+      const batteryPercent = document.getElementById('battery-percent');
+      const batteryStatus = document.getElementById('battery-status');
+      const batteryRing = document.getElementById('battery-ring');
+      const homeCourseProgress = document.getElementById('home-course-progress');
+      const courseProgressText = document.getElementById('course-progress-text');
+
+      if (headerBattery) headerBattery.textContent = `${pct}%`;
+      if (headerStreak) headerStreak.textContent = state.streak || 1;
+      if (batteryPercent) batteryPercent.textContent = `${pct}%`;
+      if (batteryStatus) {
+        batteryStatus.textContent = pct >= 100 ? 'Fully Charged! ✨' : (pct >= 50 ? 'Peacefully Glowing' : 'Ready to Charge');
+      }
+      if (batteryRing) {
+        const circumference = 326.72;
+        batteryRing.style.strokeDashoffset = circumference - (pct / 100) * circumference;
+      }
+      const doneDays = (state.completedDays || []).length;
+      if (homeCourseProgress) homeCourseProgress.textContent = `${doneDays}/7`;
+      if (courseProgressText) courseProgressText.textContent = `${doneDays} / 7 Days`;
+    }
+
+    function addBattery(amount, message) {
+      state.battery = Math.min(100, (state.battery || 0) + amount);
+      saveState();
+      updateBatteryUI();
+      if (message) showToast(message, '✨');
+    }
+
+    function triggerSparkles(x, y) {
+      for (let i = 0; i < 10; i++) {
+        const s = document.createElement('div');
+        s.className = 'sparkle-particle';
+        const angle = (Math.PI * 2 * i) / 10;
+        const dist = 25 + Math.random() * 35;
+        s.style.left = `${x}px`;
+        s.style.top = `${y}px`;
+        s.style.setProperty('--tx', `${Math.cos(angle) * dist}px`);
+        s.style.setProperty('--ty', `${Math.sin(angle) * dist}px`);
+        document.body.appendChild(s);
+        setTimeout(() => s.remove(), 750);
+      }
+    }
+
+    // ==========================================
+    // 4. AAJ KI MURLI
+    // ==========================================
+    const dailyMurlis = {
+      today: {
+        dateLabel: '26 December 2026',
+        saar: '"Meethe bachche — Tum sirf body nahi, ek shant aur chamakti hui Soul (Jyoti Bindu) ho. Apni shanti ko kisi external situation ka mohtaj mat banao."',
+        question: 'Sacha mental peace pane ka sabse easy tarika kaunsa hai?',
+        answer: 'Har roz subah 10 minute body-consciousness se bahar aakar "Main ek shant aatma hoon" ka abhyas karo. Jab aap khud ko driver (soul) samajhte hain, toh life ki traffic se dar nahi lagta.',
+        fullText: [
+          'Om Shanti. Meethe bachche, Baap (Supreme Soul) aakar sabse pehle aapko apna sahi parichay dete hain. Duniya me sabhi log khud ko sirf sharir (body) samajhkar kaam karte hain, isiliye chhoti-chhoti baaton par tension, gussa aur dukh feel hota hai.',
+          'Lekin jab aap subah uthkar pehle yeh practice karte ho ki "Main ek shant, chamakti hui aatma (Jyoti Bindu) hoon — yeh sharir mera vastra (dress) hai", toh dimag turant halka aur clear ho jata hai.',
+          'Din me har 2 ghante baad 1 minute ka Traffic Control pause zaroor lo. Bas ek pyara thought create karo: "Main Master Shanti ka Sagar hoon, main safe hoon, aur sab kuch mere kalyan ke liye ho raha hai." Om Shanti.'
+        ],
+        dharna: [
+          'Aaj har 2 ghante me 1 minute ka Traffic Control pause lekar khud ko remind karein: "Om Shanti, main safe aur calm hoon."',
+          'Kisi ki rude baat ko sponge ki tarah soak karne ke bajaye mirror ki tarah reflect karke jaane dein.',
+          'Raat ko sone se pehle apna din aur chintaayein Paramatma ko handover karke halka hokar soyein.'
+        ],
+        vardan: '"Har paristhiti me achal, adol rehkar apni positive vibrations se vayu-mandal ko shant banane wale Master Shanti ke Sagar bhav."',
+        slogan: '"Jahan shanti aur pavitrata hai, wahan success aur khushi khud chalkar aati hai."',
+        cards: [
+          { theme: 'Essence', icon: '🌟', point: 'Tum sirf body nahi, ek shant aur shaktishali Soul (Jyoti Bindu) ho.', example: '5 seconds socho: "Main is body ko chalane wala driver hoon, situation se alag aur calm hoon."' },
+          { theme: 'Mind Detox', icon: '📱', point: 'Notifications ko mute kar sakte ho, waise hi negative thoughts ko bhi mute karo.', example: 'Overthinking loop chale toh kaho: "Stop! Yeh thought mere kaam ka nahi hai."' },
+          { theme: 'Relationships', icon: '🪞', point: 'Doosron ke behavior ko mirror ki tarah dekho, sponge ki tarah soak mat karo.', example: 'Koi rude bole toh muskura kar reply do aur aage badho.' },
+          { theme: 'Morning Routine', icon: '🔋', point: 'Jaise phone charge karte ho, waise hi subah 10 min Soul ko bhi charge karo.', example: 'Uthne ke baad 1 minute socho: "Aaj mera din shant aur lucky hoga."' },
+          { theme: 'Inner Power', icon: '🕊️', point: 'Kam bolo, dheere bolo, meetha bolo — yahi sabse badi superpower hai.', example: 'Ek calm smile aur 10 second ka silence instant inner peace deta hai.' }
+        ]
+      },
+      yesterday: {
+        dateLabel: '25 December 2026',
+        saar: '"Meethe bachche — Overthinking se mukti ka matlab hai: present moment me rehna aur jo hua use Full Stop lagana."',
+        question: 'Beeti hui baaton ka regret ya future ka fear kaise khatam karein?',
+        answer: 'Past ek canceled cheque hai aur future ek blank paper. Sirf Present aapke haath me hai.',
+        fullText: [
+          'Om Shanti. Meethe bachche, past ek canceled cheque ki tarah hai aur future ek blank paper hai. Aapke haath me sirf present moment hai.',
+          'Gratitude ki aadat sabse badi shakti hai. Jo aaj aapke paas hai uske liye dil se thank you bolo. Om Shanti.'
+        ],
+        dharna: ['Kisi bhi galti par khud ko criticize karne ke bajaye lesson lekar aage badhein.', 'Din me 3 baar kisi ko dil se "Thank You" bolein.'],
+        vardan: '"Beeti baaton ko Full Stop lagakar sada light aur cheerful rehne wale Khushnaseeb Aatma bhav."',
+        slogan: '"Question mark (?) ki jagah Full Stop (.) lagana hi asli samajhdari hai."',
+        cards: [
+          { theme: 'Full Stop', icon: '⚪', point: 'Jo baat beet gayi, use bar-bar replay mat karo — ek dot (.) lagao.', example: 'Lesson note banakar aage badho.' },
+          { theme: 'Gratitude', icon: '🙏', point: 'Jo paas hai uski khushi manao.', example: 'Comparison chhodo, apni journey enjoy karo.' }
+        ]
+      },
+      daybefore: {
+        dateLabel: '24 December 2026',
+        saar: '"Meethe bachche — Asli power gussa dikhane me nahi, shant rehkar situation ko handle karne me hai."',
+        question: 'Gussa aane par turant control kaise karein?',
+        answer: 'Gusse ke pehle 10 seconds bolna band kar dein aur ek gehri saans lein.',
+        fullText: [
+          'Om Shanti. Meethe bachche, asli spiritual power shant rehkar situation ko smartly handle karne me hai. Tolerance aur sweetness aapke rishton ko khubsurat banati hai. Om Shanti.'
+        ],
+        dharna: ['Kisi bhi tense discussion me 5 second ka pause lekar hi jawab dein.'],
+        vardan: '"Sada sweet words aur smiling face se sabka dil jeetne wale Snehi aur Sahyogi bhav."',
+        slogan: '"Tolerance kamzori nahi, sabse badi spiritual superpower hai."',
+        cards: [
+          { theme: 'Anger Reset', icon: '🌊', point: 'Gussa ek garam koyla hai jo pehle aapke apne haath jalata hai.', example: 'Triggering message par 10 minute baad calm hokar reply do.' }
+        ]
+      }
+    };
+
+    let currentMurliDay = 'today';
+    let currentMurliIdx = 0;
+    let murliAutoplayInterval = null;
+    let isNarrating = false;
+
+    function selectMurliDay(dayKey) {
+      if (isNarrating) stopNarration();
+      if (murliAutoplayInterval) toggleMurliAutoplay();
+      currentMurliDay = dayKey;
+      currentMurliIdx = 0;
+      document.querySelectorAll('.murli-day-pill').forEach(btn => {
+        btn.className = btn.dataset.day === dayKey
+          ? 'murli-day-pill px-4 py-2 rounded-full text-xs font-bold transition bg-gold-400/20 border border-gold-400/50 text-gold-300'
+          : 'murli-day-pill px-4 py-2 rounded-full text-xs font-semibold transition glass-light text-slate-300 hover:border-gold-400/40';
+      });
+      document.getElementById('qa-answer-box').classList.remove('open');
+      document.getElementById('qa-toggle-badge').textContent = 'Reveal Answer ↓';
+      document.getElementById('full-murli-box').classList.add('hidden');
+      document.getElementById('full-murli-toggle-badge').textContent = 'Read Full Murli ↓';
+      renderDailyMurli();
+    }
+
+    function renderDailyMurli() {
+      const m = dailyMurlis[currentMurliDay];
+      document.getElementById('murli-date-subtitle').textContent = `${m.dateLabel} • Effortless visual reading & calm narration`;
+      document.getElementById('murli-saar').textContent = m.saar;
+      document.getElementById('murli-question').textContent = `Q: ${m.question}`;
+      document.getElementById('murli-answer').textContent = m.answer;
+      document.getElementById('murli-vardan').textContent = m.vardan;
+      document.getElementById('murli-slogan').textContent = m.slogan;
+      document.getElementById('murli-full-text').innerHTML = (m.fullText || []).map(p => `<p>${p}</p>`).join('');
+      document.getElementById('murli-dharna-list').innerHTML = m.dharna.map(pt => `<li class="flex items-start gap-2"><span class="text-gold-300">✦</span><span>${pt}</span></li>`).join('');
+      renderMurliCard();
+    }
+
+    function toggleFullMurli() {
+      const box = document.getElementById('full-murli-box');
+      const badge = document.getElementById('full-murli-toggle-badge');
+      const isHidden = box.classList.toggle('hidden');
+      badge.textContent = isHidden ? 'Read Full Murli ↓' : 'Hide Full Murli ↑';
+    }
+
+    function toggleQA() {
+      const box = document.getElementById('qa-answer-box');
+      const badge = document.getElementById('qa-toggle-badge');
+      const open = box.classList.toggle('open');
+      badge.textContent = open ? 'Hide Answer ↑' : 'Reveal Answer ↓';
+    }
+
+    function copyKeepsake(type) {
+      const m = dailyMurlis[currentMurliDay];
+      const text = type === 'vardan' ? `Vardan: ${m.vardan}` : `Slogan: ${m.slogan}`;
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast('Copied & saved to heart! 💛', '✨');
+      } catch (e) {}
+    }
+
+    function toggleMurliNarration() {
+      if (isNarrating) { stopNarration(); return; }
+      if (!('speechSynthesis' in window)) { showToast('Audio narration not supported.', '🔊'); return; }
+      const m = dailyMurlis[currentMurliDay];
+      const utter = new SpeechSynthesisUtterance(`Om Shanti. ${m.saar}`);
+      utter.rate = 0.88;
+      utter.onend = () => stopNarration();
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utter);
+      isNarrating = true;
+      document.getElementById('narrate-icon').textContent = '⏸';
+      document.getElementById('narrate-label').textContent = 'Stop Listening';
+    }
+
+    function stopNarration() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      isNarrating = false;
+      document.getElementById('narrate-icon').textContent = '🔊';
+      document.getElementById('narrate-label').textContent = 'Listen Murli';
+    }
+
+    function renderMurliCard() {
+      const cards = dailyMurlis[currentMurliDay].cards;
+      const card = cards[currentMurliIdx];
+      const key = `${currentMurliDay}_${currentMurliIdx}`;
+      document.getElementById('murli-theme').textContent = card.theme;
+      document.getElementById('murli-visual').textContent = card.icon;
+      document.getElementById('murli-point').textContent = card.point;
+      document.getElementById('murli-example').textContent = card.example;
+      document.getElementById('murli-index-text').textContent = currentMurliIdx + 1;
+      document.getElementById('murli-total-text').textContent = cards.length;
+      document.getElementById('story-progress-bars').innerHTML = cards.map((_, i) => `<div class="h-1 flex-1 rounded-full ${i <= currentMurliIdx ? 'bg-gold-300' : 'bg-white/15'}"></div>`).join('');
+      const btn = document.getElementById('murli-got-it-btn');
+      if (state.completedMurliCards.includes(key)) {
+        btn.textContent = 'Completed ✓';
+        btn.className = 'px-5 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-bold text-sm';
+      } else {
+        btn.textContent = 'Got It ✨ (+10%)';
+        btn.className = 'px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 font-bold text-sm';
+      }
+    }
+
+    function nextMurliCard() {
+      const cards = dailyMurlis[currentMurliDay].cards;
+      currentMurliIdx = (currentMurliIdx + 1) % cards.length;
+      renderMurliCard();
+    }
+
+    function prevMurliCard() {
+      const cards = dailyMurlis[currentMurliDay].cards;
+      currentMurliIdx = (currentMurliIdx - 1 + cards.length) % cards.length;
+      renderMurliCard();
+    }
+
+    function markMurliGotIt() {
+      const key = `${currentMurliDay}_${currentMurliIdx}`;
+      if (!state.completedMurliCards.includes(key)) {
+        state.completedMurliCards.push(key);
+        addBattery(10, 'Murli Point Absorbed! +10% Soul Battery');
+      }
+      renderMurliCard();
+    }
+
+    function toggleMurliAutoplay() {
+      const icon = document.getElementById('autoplay-icon');
+      const label = document.getElementById('autoplay-label');
+      if (murliAutoplayInterval) {
+        clearInterval(murliAutoplayInterval);
+        murliAutoplayInterval = null;
+        icon.textContent = '▶';
+        label.textContent = '60s Story Mode';
+      } else {
+        icon.textContent = '⏸';
+        label.textContent = 'Playing...';
+        murliAutoplayInterval = setInterval(nextMurliCard, 12000);
+      }
+    }
+
+    // ==========================================
+    // 5. MEDITATION ROOM & AUDIO
+    // ==========================================
+    let audioCtx = null, droneGain = null, droneOsc1 = null, droneOsc2 = null, droneOsc3 = null, noiseNode = null, chimeInterval = null, melodyInterval = null;
+    let isMeditating = false, medDuration = 300, medRemaining = 300, medTimerInterval = null, breathInterval = null;
+    const breathPhrases = ['Inhale Peace... (4s) ✨', 'Hold Gently... (4s) 🌟', 'Exhale Overthinking... (4s) 🕊️'];
+
+    function initAudio() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    function playBellChime(freq = 528, gainLevel = 0.2) {
+      try {
+        initAudio();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(gainLevel, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 4.0);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 4.0);
+      } catch (e) {}
+    }
+
+    function stopAudio() {
+      [droneOsc1, droneOsc2, droneOsc3, noiseNode].forEach(n => { if (n) { try { n.stop(); } catch (e) {} } });
+      droneOsc1 = droneOsc2 = droneOsc3 = noiseNode = null;
+      if (chimeInterval) { clearInterval(chimeInterval); chimeInterval = null; }
+      if (melodyInterval) { clearInterval(melodyInterval); melodyInterval = null; }
+    }
+
+    function startAudio() {
+      const mode = document.getElementById('soundscape-select').value;
+      if (mode === 'silence') return;
+      initAudio();
+      stopAudio();
+      const vol = parseFloat(document.getElementById('med-volume').value);
+      if (mode === 'drone') {
+        droneGain = audioCtx.createGain();
+        droneGain.gain.setValueAtTime(Math.max(0.01, vol * 0.2), audioCtx.currentTime);
+        droneGain.connect(audioCtx.destination);
+        droneOsc1 = audioCtx.createOscillator(); droneOsc1.frequency.value = 216; droneOsc1.connect(droneGain); droneOsc1.start();
+        droneOsc2 = audioCtx.createOscillator(); droneOsc2.frequency.value = 324; droneOsc2.connect(droneGain); droneOsc2.start();
+      } else if (mode === 'chimes') {
+        const notes = [528, 659.25, 783.99, 587.33]; let i = 0;
+        playBellChime(notes[0], vol * 0.28);
+        chimeInterval = setInterval(() => { i = (i + 1) % notes.length; playBellChime(notes[i], vol * 0.25); }, 5000);
+      } else if (mode === 'om') {
+        droneGain = audioCtx.createGain();
+        droneGain.gain.setValueAtTime(Math.max(0.01, vol * 0.22), audioCtx.currentTime);
+        droneGain.connect(audioCtx.destination);
+        droneOsc1 = audioCtx.createOscillator(); droneOsc1.frequency.value = 136.1; droneOsc1.connect(droneGain); droneOsc1.start();
+        droneOsc2 = audioCtx.createOscillator(); droneOsc2.type = 'triangle'; droneOsc2.frequency.value = 272.2; droneOsc2.connect(droneGain); droneOsc2.start();
+      } else if (mode === 'flute') {
+        const notes = [261.63, 293.66, 329.63, 392.00, 440.00]; let i = 0;
+        const playN = (f) => playBellChime(f, vol * 0.16);
+        playN(notes[0]);
+        melodyInterval = setInterval(() => { i = (i + 1) % notes.length; playN(notes[i]); }, 3600);
+      } else if (mode === 'rain') {
+        const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * 2, audioCtx.sampleRate);
+        const out = buf.getChannelData(0);
+        for (let i = 0; i < out.length; i++) out[i] = (Math.random() * 2 - 1) * 0.15;
+        noiseNode = audioCtx.createBufferSource(); noiseNode.buffer = buf; noiseNode.loop = true;
+        const filter = audioCtx.createBiquadFilter(); filter.type = 'lowpass'; filter.frequency.value = 600;
+        droneGain = audioCtx.createGain(); droneGain.gain.value = vol * 0.3;
+        noiseNode.connect(filter); filter.connect(droneGain); droneGain.connect(audioCtx.destination); noiseNode.start();
+      }
+    }
+
+    function updateSoundscape() { if (isMeditating) startAudio(); }
+    function updateVolume(val) { if (droneGain && audioCtx) droneGain.gain.setTargetAtTime(Math.max(0.001, parseFloat(val) * 0.22), audioCtx.currentTime, 0.2); }
+    function formatTime(sec) { return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`; }
+    function updateMedUI() {
+      document.getElementById('med-time-display').textContent = formatTime(medRemaining);
+      document.getElementById('med-timer-ring').style.strokeDashoffset = 339.29 - (medRemaining / medDuration) * 339.29;
+    }
+    function setMedTimer(seconds) {
+      if (isMeditating) toggleMeditation();
+      medDuration = seconds; medRemaining = seconds; updateMedUI();
+      document.querySelectorAll('.med-preset-btn').forEach(btn => {
+        btn.className = parseInt(btn.dataset.sec) === seconds
+          ? 'med-preset-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-gold-400/20 border border-gold-400/50 text-gold-300'
+          : 'med-preset-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-light';
+      });
+    }
+    function toggleMeditation() {
+      const btn = document.getElementById('med-play-btn');
+      const orb = document.getElementById('jyoti-orb');
+      const prompt = document.getElementById('breath-prompt');
+      if (isMeditating) {
+        isMeditating = false; clearInterval(medTimerInterval); clearInterval(breathInterval); stopAudio();
+        btn.textContent = '▶ Resume Meditation'; orb.classList.remove('orb-breathing'); prompt.textContent = 'Paused — Take your time';
+      } else {
+        isMeditating = true; btn.textContent = '⏸ Pause'; orb.classList.add('orb-breathing'); startAudio();
+        let pIdx = 0; prompt.textContent = breathPhrases[pIdx];
+        breathInterval = setInterval(() => { pIdx = (pIdx + 1) % breathPhrases.length; prompt.textContent = breathPhrases[pIdx]; }, 4000);
+        medTimerInterval = setInterval(() => {
+          medRemaining--; updateMedUI();
+          if (medRemaining <= 0) { toggleMeditation(); addBattery(25, 'Meditation Complete! +25% Soul Battery'); medRemaining = medDuration; updateMedUI(); }
+        }, 1000);
+      }
+    }
+    function resetMeditation() {
+      if (isMeditating) toggleMeditation();
+      medRemaining = medDuration; updateMedUI();
+      document.getElementById('med-play-btn').textContent = '▶ Start Meditation';
+      document.getElementById('breath-prompt').textContent = 'Press Play to Begin Your Quiet Pause';
+    }
+
+    // ==========================================
+    // 6. 7-DAY COURSE
+    // ==========================================
+    const courseDays = [
+      { day: 1, title: 'Who am I? (Main Kaun Hoon?)', subtitle: 'Body vs Soul', desc: 'Aap sirf body nahi, ek shant chamakti hui Soul (Jyoti Bindu) ho.', example: 'Car driver se alag hoti hai, waise hi Soul body se alag hai.', points: ['Soul maathe ke beech rehti hai.', '7 qualities: Peace, Love, Bliss, Purity, Power, Knowledge, Truth.'], practice: 'Din me 5 baar sochein: "Main ek shant Soul hoon."', takeaway: 'Main ek shant, anandmayi Soul hoon.', visual: '<div class="text-3xl">🚗 ≠ ✨</div>' },
+      { day: 2, title: 'Supreme Soul (Parmatma)', subtitle: 'Charging the Battery', desc: 'Parmatma (Shiv Baba) Shanti, Pyaar aur Shakti ke unlimited sagar hain.', example: 'Mobile charger ki tarah unhe yaad karke soul charge karo.', points: ['Woh sabhi souls ke Spiritual Father hain.'], practice: '2 minute golden light imagine karein.', takeaway: 'Connection with the Source = Instant Inner Power.', visual: '<div class="text-3xl">☀️ ━━⚡━━ ✨</div>' },
+      { day: 3, title: 'Three Worlds (Teen Lok)', subtitle: 'Corporeal, Subtle, Soul World', desc: 'Universe 3 levels me hai: Sthul, Sukshm aur Paramdham.', example: 'Actor stage par role nibha kar ghar laut jata hai.', points: ['Paramdham hamara asli ghar hai.'], practice: '1 minute shant Paramdham yaad karein.', takeaway: 'Hum sab Paramdham ke rehne wale hain.', visual: '<div class="text-sm font-bold text-gold-300">Paramdham • Sukshm • Sthul</div>' },
+      { day: 4, title: 'Law of Karma', subtitle: 'As You Think, So You Create', desc: 'Har thought, word aur action ek karma hai.', example: 'Mango seed se mango hi milta hai.', points: ['Positive thoughts = Good Karma.'], practice: 'Aaj kisi ke liye 3 achhi baatein sochein.', takeaway: 'Doosron ko duayein do.', visual: '<div class="text-2xl">🌱 ➔ 🌳 ➔ 🍎</div>' },
+      { day: 5, title: 'Cycle of Time (4 Yugas)', subtitle: 'Kalpa Vriksha', desc: 'Time ek circle hai: Satyug, Tretayug, Dwaparyug, Kaliyug.', example: 'Raat ke baad subah aana pakka hai.', points: ['Abhi self-transformation ka best time hai.'], practice: 'Aaj positive aur hopeful rahein.', takeaway: 'Har andheri raat ke baad sunehri subah aati hai.', visual: '<div class="text-3xl">🔄</div>' },
+      { day: 6, title: '8 Powers of the Soul', subtitle: 'Asht Shakti Toolkit', desc: 'Har soul ke andar 8 superpowers hain: Withdraw, Pack Up, Tolerate, Adjust, Discern, Judge, Face, Co-operate.', example: 'Overthinking par Pack Up use karein.', points: ['Meditation se 8 powers active hoti hain.'], practice: 'Ek tension par Full Stop lagayein.', takeaway: 'Use your inner superpowers.', visual: '<div class="text-2xl">🛡️ ⚡ 💎</div>' },
+      { day: 7, title: 'Rajyoga Lifestyle', subtitle: 'Easy Yogi in Daily Life', desc: 'Kaam aur family ke beech shant rehna hi Lotus Lifestyle hai.', example: 'Deadline me bhi calm rehna.', points: ['Subah aur raat 5 min Soul charge karein.'], practice: 'Din me Traffic Control pause lein.', takeaway: 'Be peaceful inside.', visual: '<div class="text-4xl">🪷</div>' }
+    ];
+    let activeModalDay = null;
+    function renderCourseGrid() {
+      document.getElementById('course-grid').innerHTML = courseDays.map(c => {
+        const done = state.completedDays.includes(c.day);
+        return `<div onclick="openLessonModal(${c.day})" class="glass hover:border-gold-400/50 transition rounded-2xl p-5 cursor-pointer flex flex-col justify-between gap-3">
+          <div class="flex justify-between"><span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold-400/15 text-gold-300">Day ${c.day}</span><span>${done ? '🏅' : '🔓'}</span></div>
+          <div><h3 class="font-serif text-lg font-bold text-white">${c.title}</h3><p class="text-xs text-slate-300 mt-1">${c.subtitle}</p></div>
+          <div class="text-xs font-semibold ${done ? 'text-emerald-300' : 'text-gold-300'}">${done ? 'Completed ✓' : 'Open Lesson →'}</div>
+        </div>`;
+      }).join('');
+    }
+    function openLessonModal(dayNum) {
+      const lesson = courseDays.find(d => d.day === dayNum); if (!lesson) return;
+      activeModalDay = dayNum;
+      document.getElementById('modal-day-badge').textContent = `Day ${lesson.day} • ${lesson.subtitle}`;
+      document.getElementById('modal-title').textContent = lesson.title;
+      document.getElementById('modal-visual').innerHTML = lesson.visual;
+      document.getElementById('modal-desc').textContent = lesson.desc;
+      document.getElementById('modal-example').textContent = lesson.example;
+      document.getElementById('modal-points').innerHTML = lesson.points.map(p => `<li>✦ ${p}</li>`).join('');
+      document.getElementById('modal-practice').textContent = lesson.practice;
+      document.getElementById('modal-takeaway').textContent = lesson.takeaway;
+      document.getElementById('lesson-modal').classList.remove('hidden');
+    }
+    function closeLessonModal() { document.getElementById('lesson-modal').classList.add('hidden'); }
+    function toggleCompleteCurrentDay() {
+      if (!activeModalDay) return;
+      const idx = state.completedDays.indexOf(activeModalDay);
+      if (idx === -1) { state.completedDays.push(activeModalDay); addBattery(10, `Day ${activeModalDay} Complete! 🏅`); }
+      else state.completedDays.splice(idx, 1);
+      saveState(); renderCourseGrid(); closeLessonModal();
+    }
+
+    // ==========================================
+    // 7. DAILY TASKS
+    // ==========================================
+    const dailyTasks = [
+      { id: 'detox', title: 'Digital Detox', desc: 'Phone side me rakh kar 5 min shanti se baithein.', icon: '📵' },
+      { id: 'traffic', title: 'Traffic Control', desc: 'Har 2 ghante baad 1 minute pause lein.', icon: '🚦' },
+      { id: 'nocomplaint', title: 'No Complaint Challenge', desc: 'Aaj 3 ghante koi complaint nahi karni.', icon: '🤫' },
+      { id: 'gratitude', title: 'Gratitude Pause', desc: 'Sone se pehle 3 achhi cheezon ke liye thank you bolein.', icon: '🙏' }
+    ];
+    function renderTasks() {
+      document.getElementById('tasks-list').innerHTML = dailyTasks.map(t => {
+        const checked = state.completedTasks.includes(t.id);
+        return `<div onclick="toggleTask('${t.id}', event)" class="glass hover:border-gold-400/50 transition cursor-pointer rounded-2xl p-4 flex items-center gap-4">
+          <div class="w-7 h-7 rounded-lg flex items-center justify-center ${checked ? 'bg-gold-400 text-slate-950 font-bold' : 'bg-white/10 border border-white/25'}">${checked ? '✓' : ''}</div>
+          <div class="text-2xl">${t.icon}</div>
+          <div class="flex-1"><h3 class="font-semibold text-sm ${checked ? 'line-through text-slate-400' : 'text-white'}">${t.title}</h3><p class="text-xs text-slate-300">${t.desc}</p></div>
+          <span class="text-xs font-bold ${checked ? 'text-emerald-300' : 'text-gold-300'}">${checked ? 'Done' : '+10%'}</span>
+        </div>`;
+      }).join('');
+    }
+    function toggleTask(taskId, evt) {
+      const idx = state.completedTasks.indexOf(taskId);
+      if (idx === -1) { state.completedTasks.push(taskId); addBattery(10, 'Task Complete! +10%'); triggerSparkles(evt.clientX, evt.clientY); }
+      else { state.completedTasks.splice(idx, 1); saveState(); }
+      renderTasks();
+    }
+
+    // ==========================================
+    // 8. WORRY BIN
+    // ==========================================
+    const affirmations = [
+      'Main ek shant, nidar aur lucky Soul hoon.',
+      'Yeh situation temporary hai, meri inner peace permanent hai.',
+      'Jo mere control me nahi, use main Paramatma ko handover karta hoon.'
+    ];
+    function letGoWorry() {
+      const input = document.getElementById('worry-input');
+      const text = input.value.trim();
+      if (!text) { showToast('Pehle apna thought likhein!', '✍️'); return; }
+      const overlay = document.getElementById('worry-dissolve-overlay');
+      const dissolveText = document.getElementById('worry-dissolve-text');
+      dissolveText.textContent = text;
+      dissolveText.className = 'text-base font-medium dissolve-anim';
+      overlay.classList.remove('hidden'); input.value = '';
+      setTimeout(() => {
+        overlay.classList.add('hidden');
+        document.getElementById('affirmation-text').textContent = `"${affirmations[Math.floor(Math.random() * affirmations.length)]}"`;
+        document.getElementById('affirmation-box').classList.remove('hidden');
+        showToast('Thought Dissolved into Light! ✨', '🕊️');
+      }, 1400);
+    }
+
+    // ==========================================
+    // 8B. BABA'S POSITIVE MESSAGES
+    // ==========================================
+    const babaVideos = [
+      { searchUrl: 'https://www.youtube.com/results?search_query=brahma+kumaris+aaj+ka+sandesh+baba+positive+message', tag: 'Inner Peace', icon: '🕊️', title: "Baba's Message: Shanti Aur Khushi Ki Chabi", quote: '"Meethe bachche — apni shanti ko kisi external situation ka mohtaj mat banao."', desc: 'Khud ko soul samajhkar halka raho.', duration: 'Watch' },
+      { searchUrl: 'https://www.youtube.com/results?search_query=bk+shivani+positive+thoughts+morning+message+hindi', tag: 'Morning Positivity', icon: '🌅', title: 'Subah Ki Positive Shuruaat (BK Message)', quote: '"Har subah ek naya vardaan hai — khud ko bless karke din shuru karo."', desc: 'Positive thoughts se apna din set karein.', duration: 'Watch' },
+      { searchUrl: 'https://www.youtube.com/results?search_query=brahma+kumaris+baba+avyakt+mahaavakya+short+message', tag: 'Avyakt Sandesh', icon: '✨', title: 'Overthinking Aur Tension Ko Full Stop', quote: '"Beeti baaton ko pyar se Full Stop (.) lagao aur halka hokar udte chalo."', desc: 'Mind ko instant light banayein.', duration: 'Watch' }
+    ];
+    let activeVideoIdx = 0;
+    function renderBabaVideos() {
+      document.getElementById('baba-video-grid').innerHTML = babaVideos.map((v, i) => `
+        <div onclick="selectBabaVideo(${i})" class="glass hover:border-gold-400/50 transition rounded-2xl p-4 cursor-pointer flex flex-col gap-2 ${i === activeVideoIdx ? 'ring-1 ring-gold-400/50' : ''}">
+          <div class="flex justify-between"><span class="text-[10px] font-bold uppercase text-gold-300">${v.tag}</span><span class="text-xs text-slate-400">▶ ${v.duration}</span></div>
+          <h4 class="font-serif text-base font-bold text-white">${v.icon} ${v.title}</h4>
+          <p class="text-xs text-slate-300">${v.desc}</p>
+        </div>`).join('');
+    }
+    function selectBabaVideo(idx) {
+      activeVideoIdx = idx; const v = babaVideos[idx];
+      document.getElementById('active-video-emoji').textContent = v.icon;
+      document.getElementById('active-video-overlay-title').textContent = v.title;
+      document.getElementById('active-video-overlay-quote').textContent = v.quote;
+      document.getElementById('active-video-link').href = v.searchUrl;
+      document.getElementById('active-video-tag').textContent = v.tag;
+      document.getElementById('active-video-desc').textContent = v.desc;
+      renderBabaVideos();
+    }
+    function markVideoWatched() { addBattery(5, "Baba's Message Received! +5%"); }
+
+    // ==========================================
+    // 8D. DIDI & BHAI CLASSES
+    // ==========================================
+    const didiBhaiClasses = [
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Overthinking', title: 'How to Stop Overthinking & Stay Calm', desc: 'Negative thoughts aur stress ko handle karne ke practical tools.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+how+to+stop+overthinking+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Morning Routine', title: 'Powerful Morning Routine & Affirmations', desc: 'Subah ki shuruaat positive soch ke saath karein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+morning+routine+positive+affirmations+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Relationships', title: 'Healing Relationships & Anger Control', desc: 'Rishton me shanti aur respect laane ke tips.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+anger+control+relationships+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Karma', title: 'Law of Karma — Create Your Destiny', desc: 'Apni soch aur karma se future bright banayein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+law+of+karma+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Self-Worth', title: 'Emotional Independence & Self-Respect', desc: 'Apni khushi ke liye khud par depend rahein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+emotional+independence+self+respect+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Sleep', title: 'Night Meditation & Deep Sleep', desc: 'Dimag shant karke gehri neend lein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+night+meditation+peaceful+sleep+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Work Balance', title: 'Stay Stress-Free at Work & College', desc: 'Pressure me andar se calm rahein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+stress+free+work+life+balance+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Forgiveness', title: 'Letting Go of the Past', desc: 'Purani yaadon ko maaf karke aage badhein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+forgiveness+letting+go+hindi' },
+      { speaker: 'shivani', speakerName: 'BK Shivani Didi', icon: '👩‍🏫', topic: 'Happiness', title: 'Being Happy Always', desc: 'Khushi ka switch apne haath me rakhein.', url: 'https://www.youtube.com/results?search_query=BK+Shivani+always+be+happy+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Amritvela', title: 'Amritvela Meditation Practice', desc: 'Gehri Rajyoga sthiti kaise banayein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+Amritvela+meditation+class+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Sankalp Shakti', title: 'Power of Positive Thoughts', desc: 'Soch se paristhitiyon ko positive badlein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+sankalp+shakti+class+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Inner Power', title: 'Fearlessness & Self-Confidence', desc: 'Dar aur chinta mitane ki class.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+fearlessness+inner+power+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Karmayog', title: 'Meditation While Working', desc: 'Kaam karte hue Baba ki yaad me rahein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+karmayog+class+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Murli Dharna', title: 'How to Absorb Murli Deeply', desc: 'Murli ke points ko life me utarein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+murli+dharna+class+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Health', title: 'Healing Mind & Body', desc: 'Shuddh sankalp se sehat badhayein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+mind+body+healing+rajyoga+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Traffic Control', title: '1-Minute Traffic Control', desc: 'Silence pauses se mind sharp banayein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+traffic+control+meditation+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Focus', title: 'Concentration for Students', desc: 'Padhai me focus badhane ke tips.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+concentration+success+students+hindi' },
+      { speaker: 'suraj', speakerName: 'BK Suraj Bhai', icon: '👨‍🏫', topic: 'Baba Ki Yaad', title: 'Stay Connected with Shiv Baba', desc: 'Sahaj roop se Paramatma ka saath anubhav karein.', url: 'https://www.youtube.com/results?search_query=BK+Suraj+Bhai+sahaj+rajyoga+baba+ki+yaad+hindi' }
+    ];
+    let activeClassFilter = 'all';
+    function filterClasses(speaker) {
+      activeClassFilter = speaker;
+      document.querySelectorAll('.class-filter-btn').forEach(btn => {
+        btn.className = btn.dataset.speaker === speaker
+          ? 'class-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-gold-400/20 border border-gold-400/50 text-gold-300'
+          : 'class-filter-btn px-4 py-2 rounded-full text-xs font-semibold transition glass-light text-slate-300';
+      });
+      renderClasses();
+    }
+    function renderClasses() {
+      const list = activeClassFilter === 'all' ? didiBhaiClasses : didiBhaiClasses.filter(c => c.speaker === activeClassFilter);
+      document.getElementById('classes-grid').innerHTML = list.map(c => `
+        <div class="glass rounded-2xl p-5 flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex justify-between text-[11px]"><span class="text-gold-300 font-bold uppercase">${c.topic}</span><span class="text-slate-300">${c.icon} ${c.speakerName}</span></div>
+            <h3 class="font-serif text-lg font-bold text-white">${c.title}</h3>
+            <p class="text-xs text-slate-300">${c.desc}</p>
+          </div>
+          <a href="${c.url}" target="_blank" rel="noopener noreferrer" onclick="addBattery(5, 'Class Opened! +5%')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 text-xs font-bold text-center">▶ Watch on YouTube</a>
+        </div>`).join('');
+    }
+
+    // ==========================================
+    // 8C. NEARBY CENTRES
+    // ==========================================
+    const bkCentresDB = {
+      gurugram: [{ name: 'Om Shanti Retreat Centre (ORC)', address: 'NH-8, Bilaspur Chowk, Gurugram, Haryana' }, { name: 'BK Centre — Sector 14', address: 'Sector 14, Near HUDA Market, Gurugram' }],
+      delhi: [{ name: 'Pandav Bhawan', address: '25, New Rohtak Road, Karol Bagh, New Delhi' }, { name: 'BK Centre — Hari Nagar', address: 'Main Jail Road, Hari Nagar, New Delhi' }],
+      mumbai: [{ name: 'BK Centre — Gamdevi', address: 'Laburnum Road, Gamdevi, Mumbai' }],
+      jaipur: [{ name: 'BK Centre — Vaishali Nagar', address: 'Near Amrapali Circle, Vaishali Nagar, Jaipur' }],
+      pune: [{ name: 'BK Centre — Mira Society', address: 'Shankar Sheth Road, Swargate, Pune' }],
+      bengaluru: [{ name: 'BK Centre — Jayanagar', address: '4th Block, Jayanagar, Bengaluru' }],
+      noida: [{ name: 'BK Centre — Sector 26', address: 'B-15, Sector 26, Noida' }],
+      faridabad: [{ name: 'BK Centre — Sector 15', address: 'Near Sector 15 Market, Faridabad' }],
+      chandigarh: [{ name: 'BK Centre — Sector 33A', address: 'Plot No. 2, Sector 33A, Chandigarh' }],
+      ahmedabad: [{ name: 'BK Centre — Navrangpura', address: 'Near Commerce Six Roads, Ahmedabad' }],
+      hyderabad: [{ name: 'Shanti Sarovar', address: 'Gachibowli, Near ISB Road, Hyderabad' }],
+      lucknow: [{ name: 'BK Centre — Gomti Nagar', address: 'Vibhuti Khand, Gomti Nagar, Lucknow' }],
+      indore: [{ name: 'BK Centre — Vijay Nagar', address: 'Scheme No. 54, Vijay Nagar, Indore' }],
+      kolkata: [{ name: 'BK Centre — Salt Lake', address: 'Sector 1, Bidhannagar, Kolkata' }]
+    };
+    function quickSearchCity(city) { document.getElementById('centre-city-input').value = city; searchCentres(); }
+    function searchCentres() {
+      const rawCity = document.getElementById('centre-city-input').value.trim();
+      const container = document.getElementById('centres-results');
+      if (!rawCity) { showToast('Please enter a city name!', '📍'); return; }
+      const mapsUrl = `https://www.google.com/maps/search/Brahma+Kumaris+centre+${encodeURIComponent(rawCity)}`;
+      const matched = bkCentresDB[rawCity.toLowerCase()];
+      if (matched) {
+        container.innerHTML = matched.map(c => `<div class="glass rounded-2xl p-4 flex flex-col sm:flex-row justify-between sm:items-center gap-3">
+          <div><h3 class="font-serif text-lg font-bold text-white">🕊️ ${c.name}</h3><p class="text-xs text-slate-300">📍 ${c.address}</p></div>
+          <a href="https://www.google.com/maps/search/${encodeURIComponent(c.name + ' ' + c.address)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 text-xs font-bold text-center">Open in Maps →</a>
+        </div>`).join('');
+      } else {
+        container.innerHTML = `<div class="glass rounded-2xl p-6 text-center space-y-3"><h3 class="font-serif text-xl font-bold text-white">Search "${rawCity}" on Google Maps</h3><a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-slate-950 text-xs font-bold">📍 Find Centres in ${rawCity}</a></div>`;
+      }
+    }
+
+    // ==========================================
+    // 8E. SOUL VIRTUE CATCH GAME
+    // ==========================================
+    const gCanvas = document.getElementById('virtue-game-canvas');
+    const gCtx = gCanvas ? gCanvas.getContext('2d') : null;
+    let gameRunning = false, gameScore = 0, gameLives = 3, gameItems = [], gameSpawnTimer = 0, gameAnimId = null, playerX = 160;
+    let gameBest = parseInt(localStorage.getItem('soullight_game_best') || '0', 10);
+    const playerRadius = 22;
+    const virtueWords = ['Peace', 'Love', 'Joy', 'Purity', 'Power', 'Calm'];
+    const negativeWords = ['Anger', 'Ego', 'Stress', 'Fear', 'Worry'];
+
+    function resizeGameCanvas() {
+      if (!gCanvas || !gCanvas.parentElement) return;
+      gCanvas.width = gCanvas.parentElement.clientWidth || 600;
+      gCanvas.height = gCanvas.parentElement.clientHeight || 380;
+    }
+    function updateGameHUD() {
+      document.getElementById('game-score').textContent = gameScore;
+      document.getElementById('game-best').textContent = gameBest;
+      document.getElementById('game-lives').textContent = gameLives > 0 ? '❤️'.repeat(gameLives) : '0';
+    }
+    function startVirtueGame() {
+      resizeGameCanvas(); gameRunning = true; gameScore = 0; gameLives = 3; gameItems = []; gameSpawnTimer = 0; playerX = gCanvas.width / 2;
+      updateGameHUD(); document.getElementById('game-overlay').classList.add('hidden');
+      if (gameAnimId) cancelAnimationFrame(gameAnimId);
+      gameLoop();
+    }
+    function endVirtueGame() {
+      gameRunning = false;
+      if (gameScore > gameBest) { gameBest = gameScore; localStorage.setItem('soullight_game_best', String(gameBest)); }
+      updateGameHUD();
+      document.getElementById('game-overlay-title').textContent = 'Om Shanti! Game Over';
+      document.getElementById('game-overlay-desc').textContent = `Score: ${gameScore} • Best: ${gameBest}`;
+      document.getElementById('game-overlay').classList.remove('hidden');
+    }
+    function gameLoop() {
+      if (!gameRunning || !gCtx) return;
+      gCtx.clearRect(0, 0, gCanvas.width, gCanvas.height);
+      if (++gameSpawnTimer >= 42) {
+        const isGood = Math.random() < 0.65;
+        gameItems.push({ x: 36 + Math.random() * Math.max(40, gCanvas.width - 72), y: -24, r: 22, speed: 2.2 + Math.random() * 1.2, isGood, word: isGood ? virtueWords[Math.floor(Math.random() * virtueWords.length)] : negativeWords[Math.floor(Math.random() * negativeWords.length)] });
+        gameSpawnTimer = 0;
+      }
+      const playerY = gCanvas.height - 44;
+      for (let i = gameItems.length - 1; i >= 0; i--) {
+        const it = gameItems[i]; it.y += it.speed;
+        gCtx.beginPath(); gCtx.arc(it.x, it.y, it.r, 0, Math.PI * 2);
+        gCtx.fillStyle = it.isGood ? '#fef3c7' : '#fee2e2'; gCtx.fill();
+        gCtx.strokeStyle = it.isGood ? '#d97706' : '#dc2626'; gCtx.lineWidth = 2; gCtx.stroke();
+        gCtx.fillStyle = it.isGood ? '#92400e' : '#991b1b'; gCtx.font = 'bold 10px sans-serif'; gCtx.textAlign = 'center'; gCtx.textBaseline = 'middle'; gCtx.fillText(it.word, it.x, it.y);
+        if (Math.hypot(it.x - playerX, it.y - playerY) < it.r + playerRadius) {
+          if (it.isGood) gameScore += 10; else gameLives--;
+          gameItems.splice(i, 1); updateGameHUD();
+          if (gameLives <= 0) { endVirtueGame(); return; }
+        } else if (it.y > gCanvas.height + 40) gameItems.splice(i, 1);
+      }
+      gCtx.beginPath(); gCtx.arc(playerX, playerY, playerRadius - 4, 0, Math.PI * 2);
+      gCtx.fillStyle = '#ffffff'; gCtx.strokeStyle = '#fbbf24'; gCtx.lineWidth = 4; gCtx.fill(); gCtx.stroke();
+      gameAnimId = requestAnimationFrame(gameLoop);
+    }
+    if (gCanvas) {
+      gCanvas.addEventListener('mousemove', e => { if (!gameRunning) return; const r = gCanvas.getBoundingClientRect(); playerX = Math.max(playerRadius, Math.min(gCanvas.width - playerRadius, e.clientX - r.left)); });
+      gCanvas.addEventListener('touchmove', e => { if (!gameRunning) return; e.preventDefault(); const r = gCanvas.getBoundingClientRect(); playerX = Math.max(playerRadius, Math.min(gCanvas.width - playerRadius, e.touches[0].clientX - r.left)); }, { passive: false });
+    }
+    window.addEventListener('keydown', e => {
+      if (!gameRunning) return;
+      if (e.key === 'ArrowLeft') playerX = Math.max(playerRadius, playerX - 28);
+      if (e.key === 'ArrowRight') playerX = Math.min(gCanvas.width - playerRadius, playerX + 28);
+    });
+
+    // ==========================================
+    // 9. UI HELPERS (TOAST, TABS, PARTICLES)
+    // ==========================================
+    const homeDailyThoughts = [
+      { tag: 'Inner Peace', text: '"Shanti koi bahar dhoondhne ki cheez nahi hai — yeh mera apna swabhav aur meri asli shakti hai."', sub: 'Om Shanti • Take 10 seconds to feel this thought deeply.' },
+      { tag: 'Self Power', text: '"Jo beet gaya uspar Full Stop (.) lagao. Naya din ek naya sunehra mauka hai."', sub: 'Om Shanti • Stay light and move forward.' },
+      { tag: 'Positivity', text: '"Har situation me kuch na kuch achha chhupa hota hai, bas dekhne ka nazariya shant rakho."', sub: 'Om Shanti • Choose peace over reaction.' },
+      { tag: 'Blessings', text: '"Sabke liye shubh bhavna aur duayein rakhna hi sabse bada dhan hai."', sub: 'Om Shanti • Spread good vibrations.' },
+      { tag: 'Connection', text: '"Main akela nahi hoon — Paramatma (Shiv Baba) har pal mere saath aur mere sahyogi hain."', sub: 'Om Shanti • Feel safe and supported.' }
+    ];
+    let homeThoughtIdx = 0;
+
+    function nextHomeThought() {
+      homeThoughtIdx = (homeThoughtIdx + 1) % homeDailyThoughts.length;
+      const t = homeDailyThoughts[homeThoughtIdx];
+      document.getElementById('home-thought-tag').textContent = t.tag;
+      document.getElementById('home-thought-text').textContent = t.text;
+      document.getElementById('home-thought-sub').textContent = t.sub;
+    }
+
+    function copyHomeThought() {
+      const text = document.getElementById('home-thought-text').textContent;
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast('Positive thought copied! 💛', '✨');
+      } catch (e) {}
+    }
+
+    let toastTimeout = null;
+    function showToast(message, icon = '✨') {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.innerHTML = `<div class="glass px-4 py-2 rounded-full flex items-center gap-2 text-xs font-semibold text-gold-300 shadow-lg"><span>${icon}</span><span>${message}</span></div>`;
+      toast.classList.remove('opacity-0', '-translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => { toast.classList.add('opacity-0', '-translate-y-4'); toast.classList.remove('opacity-100', 'translate-y-0'); }, 2600);
+    }
+
+    function switchTab(tabName) {
+      const target = document.getElementById(`tab-${tabName}`) || document.getElementById('tab-home');
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      target.classList.remove('hidden');
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.className = btn.dataset.tab === tabName
+          ? 'nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-3 text-left bg-gold-400/20 text-gold-300 border border-gold-400/40'
+          : 'nav-btn w-full px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-3 text-left text-slate-300 hover:text-white hover:bg-white/5';
+      });
+      document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+        btn.className = btn.dataset.tab === tabName
+          ? 'mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px] font-bold text-gold-300 bg-gold-400/15'
+          : 'mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1 rounded-xl text-[10px] font-medium text-slate-300';
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+
+    const canvas = document.getElementById('soul-canvas');
+    const ctx = canvas ? canvas.getContext('2d') : null;
+    let particles = [];
+    function resizeCanvas() { if (!canvas) return; canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    function initParticles() {
+      if (!canvas) return;
+      particles = Array.from({ length: 40 }, () => ({ x: Math.random() * canvas.width, y: Math.random() * canvas.height, r: 1 + Math.random() * 2, vy: -0.2 - Math.random() * 0.3, alpha: 0.25 + Math.random() * 0.5 }));
+    }
+    function animateParticles() {
+      if (!ctx || !canvas) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const color = document.body.classList.contains('dark-mode') ? '243, 213, 141' : '184, 134, 40';
+      particles.forEach(p => {
+        p.y += p.vy; if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width; }
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fillStyle = `rgba(${color}, ${p.alpha})`; ctx.fill();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+
+    window.addEventListener('resize', () => { resizeCanvas(); initParticles(); resizeGameCanvas(); });
+    window.onload = function () {
+      applyTheme(state.theme || 'warm');
+      resizeCanvas(); initParticles(); animateParticles();
+      updateBatteryUI(); renderDailyMurli(); renderCourseGrid(); renderTasks();
+      renderBabaVideos(); renderClasses(); quickSearchCity('Gurugram');
+      updateMedUI(); updateGameHUD(); switchTab('home');
+    };
+  </script>
+</body>
+</html>
